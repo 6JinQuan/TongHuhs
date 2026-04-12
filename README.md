@@ -108,7 +108,7 @@ AI 自动检测异常闯入 → 现场语音警告 → 连续拍照取证 → �
 
 **开发者**：刘金泉（湛江市第二中学）  
 **邮箱**：LJQ3.26@qq.com（可替换为真实邮箱）  
-**反馈建议**：请在 GitHub/Gitee Issues 中提出
+**反馈建议**：请在 GitHub/Gitee Issues 中提出  
 **项目地址**：[Gitee](https://gitee.com/LJQ670/tonghuhs)
 
 ---
